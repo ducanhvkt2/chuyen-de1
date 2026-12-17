@@ -1,0 +1,92 @@
+:root {
+    color-scheme: dark;
+
+      /* Palette: Sơn mài đương đại - Đồng - Chu sa - Chàm */
+    --bg-base: #0b0908;
+    --bg-elevated: #14100d;
+    --bg-surface: #1b1512;
+    --bg-surface-hover: #261e19;
+    --bg-inset: #0e0b09;
+
+    --text-primary: #f7f1e7;
+    --text-secondary: #d4c8b8;
+    --text-muted: #9b8e7e;
+
+    --accent-bronze: #d4a359;
+    --accent-bronze-deep: #9c6d28;
+    --accent-vermilion: #c93b2b;
+    --accent-indigo: #6b8afd;
+    --accent-emerald: #34d399;
+
+    --border-subtle: rgba(212, 163, 89, 0.2);
+    --border-strong: rgba(212, 163, 89, 0.45);
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+
+    --shadow-card: 0 20px 45px -15px rgba(0, 0, 0, 0.78);
+    --shadow-glow: 0 0 24px rgba(212, 163, 89, 0.22);
+    }
+
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    }
+
+    html, body {
+    min-height: 100%;
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+    }
+
+    code, pre, .font-mono {
+    font-family: var(--font-mono);
+    }
+
+    button {
+    font-family: inherit;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+    outline: 2px solid var(--accent-bronze);
+    outline-offset: 2px;
+    }
+
+    ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+    }
+
+    ::-webkit-scrollbar-track {
+    background: var(--bg-inset);
+    }
+
+    ::-webkit-scrollbar-thumb {
+    background: #3a2b22;
+    border-radius: 999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-bronze);
+    }
